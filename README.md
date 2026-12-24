@@ -1,5 +1,15 @@
 # מדריך ניהול וצריבת בקרים - פרויקט בית חכם (SmartHome)
 
+![ESP32-C3](https://img.shields.io/badge/ESP32--C3-E7352C?style=flat-square&logo=espressif&logoColor=white)
+![PlatformIO](https://img.shields.io/badge/PlatformIO-FF7F00?style=flat-square&logo=platformio&logoColor=white)
+![Home Assistant](https://img.shields.io/badge/Home%20Assistant-18BCF2?style=flat-square&logo=homeassistant&logoColor=white)
+![Raspberry Pi HAOS](https://img.shields.io/badge/Raspberry%20Pi%20(HAOS)-A22846?style=flat-square&logo=raspberrypi&logoColor=white)
+![MQTT Auto-Discovery](https://img.shields.io/badge/MQTT-Auto--Discovery-660066?style=flat-square&logo=mqtt&logoColor=white)
+![ArduinoOTA](https://img.shields.io/badge/Updates-ArduinoOTA-00979D?style=flat-square&logo=arduino&logoColor=white)
+![IRremote](https://img.shields.io/badge/IR-IRremote-4A5568?style=flat-square)
+![C++](https://img.shields.io/badge/C%2B%2B-Arduino-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Project%20Page-18181B?style=flat-square&logo=vercel&logoColor=white)](https://yagelmish.vercel.app/projects/smart-home)
+
 פרויקט זה מנהל בקרים מבוססי **ESP32-C3 SuperMini** המנוהלים ישירות ע"י שרת **Home Assistant** שרץ על **Raspberry Pi** בתקשורת **MQTT**:
 
 1. **בקר מאוחד למטבח (`kitchen_controller`)** - שליטה במקביל על **המקרר** (ניתוק מעגל) ועל **בר המים** (לחיצה של 5.5 שניות) באופטוקופלרים.
